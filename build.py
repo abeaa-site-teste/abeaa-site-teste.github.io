@@ -218,6 +218,8 @@ def destaques_html():
                 ver = '<a class="more" href="#espaco-mutua">Espaço Mútua →</a>' + ver
             if fontes == "regiao":
                 ver = '<span class="hl-sub">Santana de Parnaíba e Pirapora do Bom Jesus</span>'
+                ver += ('<a class="more" href="https://prefeitura.santanadeparnaiba.sp.gov.br/Plataforma/secom/Metas?id=sjajiplfkTZ2w-jK99Mg_yyNupdYCtaYIvIBVZY82HICmWzhc4RqjXUryEFITLtOCMENWw2" target="_blank" rel="noopener">'
+                        'Obras previstas em Santana de Parnaíba (Plano de Metas da Prefeitura) →</a>')
                 if any(i.get("exemplo") is True for i in grupo):
                     ver += ' <span class="pend">exemplo para aprovação da diretoria</span>'
             _ent = {"ABEAA": " ent-abeaa", "CREA-SP": " ent-crea", "Confea": " ent-confea", "Mútua": " ent-mutua"}.get(nome, "")

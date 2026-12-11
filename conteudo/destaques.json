@@ -1,5 +1,46 @@
 [
   {
+    "titulo": "Anuidade 2027 do CREA-SP tem desconto de até 15% no pagamento à vista",
+    "data": "2026-12-11",
+    "fonte": "CREA-SP",
+    "resumo": "Quem pagar a anuidade 2027 em cota única tem 15% de desconto até 31 de janeiro, 10% até 28 de fevereiro e 5% até 31 de março. Recém-formados que pedirem o registro em até seis meses da conclusão do curso ficam isentos, e em até um ano têm 90% de desconto; o mesmo desconto de 90% vale, entre outros casos, para homens com 65 anos ou 35 anos de registro e mulheres com 60 anos ou 30 anos de registro. O pagamento pode ser por boleto, Pix ou cartão, em até 6 boletos ou 12 vezes no cartão, e os boletos ficam disponíveis no CreaOne a partir de 1º de janeiro.",
+    "link": "https://www.creasp.org.br/noticia/crea-sp-oferece-descontos-e-condicoes-especiais-na-anuidade-2027/"
+  },
+  {
+    "titulo": "Confea aprova a regulamentação do exercício profissional dos tecnólogos",
+    "data": "2026-12-10",
+    "fonte": "Confea",
+    "resumo": "O Plenário do Confea aprovou a resolução que regulamenta o exercício profissional dos tecnólogos, organizando as atividades por modalidade, com parâmetros para a fiscalização. Na mesma sessão, a emissão da Certidão de Acervo Operacional (CAO) passou a exigir atestado registrado e vinculado às ARTs correspondentes, e uma decisão normativa definiu as atividades técnicas de manejo arbóreo, como laudo de risco, poda, corte e supressão. A notícia não informa a data de entrada em vigor.",
+    "link": "https://www.confea.org.br/confea-aprova-regulamentacao-do-exercicio-profissional-dos-tecnologos"
+  },
+  {
+    "titulo": "Mútua completa 49 anos e lança novo site",
+    "data": "2026-12-07",
+    "fonte": "Mútua",
+    "resumo": "A Mútua completou 49 anos em 7 de dezembro e lançou um novo site, no mesmo endereço, www.mutua.com.br. Logo na abertura aparecem o Clube Mútua, a Previdência, o Plano de Saúde e os benefícios sociais e reembolsáveis, com os caminhos Associe-se e Solicitar benefício; sócios contribuintes, estudantes (Mútua Júnior) e entidades de classe têm seções próprias. A Mútua tem mais de 190 mil associados.",
+    "link": "https://www.mutua.com.br/noticias/mutua-completa-49-anos-e-lanca-novo-site-mais-claro-dinamico-e-interativo"
+  },
+  {
+    "titulo": "Santana de Parnaíba inaugura o Parque Municipal do Cururuquara",
+    "data": "2026-12-11",
+    "fonte": "Outra",
+    "veiculo": "O Anhanguera",
+    "regiao": true,
+    "exemplo": true,
+    "resumo": "Com inauguração em 12 de dezembro, o 12º parque municipal da cidade fica na Rua Polônia, 343, no Recanto Maravilha, e atende a região do Cururuquara. Com cerca de 21 mil m², tem parquinho, pista de caminhada, academia ao ar livre, quadra de areia, quadra de basquete 3x3, campo de futebol e espaço para pets.",
+    "link": "https://www.oanhanguera.com.br/noticias/parque-do-cururuquara-sera-inaugurado-neste-sabado-em-santana-de-parnaiba"
+  },
+  {
+    "titulo": "Pirapora do Bom Jesus abre consulta para o novo Plano Municipal de Educação",
+    "data": "2026-12-09",
+    "fonte": "Outra",
+    "veiculo": "Prefeitura de Pirapora do Bom Jesus",
+    "regiao": true,
+    "exemplo": true,
+    "resumo": "No Fórum Municipal de Educação, em 4 de dezembro, a Secretaria da Educação apresentou os avanços recentes e os desafios para a próxima década e lançou um QR Code para os moradores enviarem sugestões, principalmente sobre o ensino em tempo integral. O novo plano deve ficar pronto até julho de 2027. Segundo a Prefeitura, 80% dos alunos da rede já estudam em tempo integral.",
+    "link": "https://www.piraporadobomjesus.sp.gov.br/forum-municipal-de-educacao-projeta-o-futuro.html"
+  },
+  {
     "titulo": "ABEAA encerra 2026 com a última reunião do ano e confraternização",
     "data": "2026-12-08",
     "fonte": "ABEAA",
@@ -26,20 +67,20 @@
   },
   {
     "titulo": "Projeto que atualiza a lei da Engenharia e da Agronomia avança no Senado",
-    "data": "2026-12-02",
+    "data": "2026-12-09",
     "fonte": "Confea",
-    "resumo": "A Comissão de Constituição e Justiça do Senado aprovou em 2 de dezembro o Projeto de Lei nº 1.024/2020, que atualiza a Lei nº 5.194/1966, a lei da Engenharia e da Agronomia. Entre os pontos estão o registro nacional único, sem necessidade de visto em outros estados, a redução da multa por atraso na anuidade de 20% para 2% e o fim do cancelamento automático do registro por falta de pagamento. O texto segue agora para a Comissão de Assuntos Sociais (CAS).",
-    "link": "https://www.confea.org.br/projeto-que-atualiza-legislacao-dos-profissionais-da-engenharia-avanca-no-senado",
+    "resumo": "O Projeto de Lei nº 1.024/2020, que atualiza a Lei nº 5.194/1966, a lei da Engenharia e da Agronomia, foi aprovado em 2 de dezembro na Comissão de Constituição e Justiça do Senado e, em seguida, na Comissão de Assuntos Sociais (CAS). Agora segue para o Plenário do Senado. Entre os pontos estão o registro nacional único, sem necessidade de visto em outros estados, a redução da multa por atraso na anuidade de 20% para 2% e o fim do cancelamento automático do registro por falta de pagamento. Na mesma sessão do Plenário do Confea, foi anunciado que a 82ª Soea será em Campo Grande (MS), de 5 a 8 de outubro de 2027.",
+    "link": "https://www.confea.org.br/plenario-destaca-avanco-do-pl-no-10242020-no-senado-federal",
     "fixar": true,
-    "chamada": "Registro nacional único, multa de 2% por atraso na anuidade e fim do cancelamento automático: o PL 1.024/2020 foi aprovado na CCJ do Senado e segue para a Comissão de Assuntos Sociais.",
+    "chamada": "Registro nacional único, multa de 2% por atraso na anuidade e fim do cancelamento automático: o PL 1.024/2020 foi aprovado na CCJ e na CAS e segue para o Plenário do Senado.",
     "acao": "Ler a notícia"
   },
   {
-    "titulo": "Registro de engenheiros entre Brasil e Portugal fica mais rápido com novo acordo",
-    "data": "2026-12-02",
+    "titulo": "Confea ratifica acordo que torna mais rápido o registro de engenheiros entre Brasil e Portugal",
+    "data": "2026-12-10",
     "fonte": "Confea",
-    "resumo": "O Confea e a Ordem dos Engenheiros de Portugal assinaram em 26 de novembro, em Coimbra, um novo Termo de Reciprocidade que reduz o prazo máximo do registro profissional de 90 para até 30 dias. O acordo elimina a taxa de candidatura, a exigência de passaporte, a autenticação de documentos e a análise curricular individual; é preciso ter graduação de no mínimo 3.600 horas no Brasil ou cinco anos de estudos em Portugal. O termo entra em vigor depois das aprovações internas das duas entidades.",
-    "link": "https://www.confea.org.br/engenheiros-terao-acesso-mais-rapido-ao-mercado-de-trabalho-brasileiro-e-portugues"
+    "resumo": "O Plenário do Confea ratificou em 10 de dezembro o novo Termo de Reciprocidade com a Ordem dos Engenheiros de Portugal, que reduz o prazo máximo do registro profissional de 90 para até 30 dias. O acordo elimina a taxa de candidatura, a exigência de passaporte, a autenticação de documentos e a análise curricular individual, e permite apresentar um certificado da entidade de origem no lugar do diploma e do histórico; é preciso ter graduação de no mínimo 3.600 horas no Brasil ou cinco anos de estudos em Portugal. O termo, sozinho, não autoriza o exercício profissional no outro país.",
+    "link": "https://www.confea.org.br/plenario-do-confea-ratifica-novo-acordo-de-reciprocidade-com-portugal"
   },
   {
     "titulo": "Proposta reconhece Engenharia e Agronomia como carreiras de Estado",
@@ -248,13 +289,6 @@
     "link": "https://www.confea.org.br/confea-adere-ao-programa-destrava-para-apoiar-retomada-de-obras-publicas"
   },
   {
-    "titulo": "Mútua amplia o Wellhub para mais 14 estados e o Distrito Federal",
-    "data": "2026-10-15",
-    "fonte": "Mútua",
-    "resumo": "Anunciado na 81ª SOEA, o Mútua Wellhub dá acesso a academias, estúdios, nutricionistas, terapias e aulas on-line, com mensalidades a partir de R$ 39,99 e sem taxa de adesão, para associados adimplentes e até três dependentes. O benefício, que já existia em São Paulo, Rio de Janeiro, Minas Gerais e Rio Grande do Sul, chega a mais 14 estados e ao DF. Para assinar, procure a sua Regional e faça a pré-inscrição.",
-    "link": "https://www.mutua.com.br/mutua-anuncia-lancamento-do-wellhub-para-mais-14-estados-e-distrito-federal-na-81a-soea/"
-  },
-  {
     "titulo": "ABEAA participa do 23º Seminário Estadual de Fiscalização do CREA-SP",
     "data": "2026-09-28",
     "fonte": "ABEAA",
@@ -300,14 +334,6 @@
     "fonte": "CREA-SP",
     "resumo": "A AEA Bragança, associação de engenheiros, arquitetos e agrônomos da Região Bragantina, entregou à Prefeitura de Bragança Paulista um anteprojeto para modernizar a gestão de contratos e orçamentos de obras e serviços de engenharia. O trabalho foi feito por meio de um termo de fomento do Confea, com apoio da Mútua e do CREA-SP, e oferece subsídios técnicos para licitações e contratações. A entrega teve a presença da presidente do CREA-SP, Lígia Mackey.",
     "link": "https://www.creasp.org.br/noticia/braganca-paulista-recebe-anteprojeto-para-inovar-na-gestao-de-obras-e-servicos-publicos/"
-  },
-  {
-    "titulo": "Inscrições abertas para o XVII Encontro Crea-SP Jovem",
-    "data": "2026-11-04",
-    "fonte": "CREA-SP",
-    "resumo": "Voltado a estudantes e jovens profissionais das Engenharias, da Agronomia e das Geociências, o encontro será em 12 de dezembro, na Sede Angélica do CREA-SP, em São Paulo, com o tema \"Um encontro para viver o presente e o futuro da profissão\". A participação é gratuita e as vagas são limitadas. A programação ainda será divulgada.",
-    "link": "https://www.creasp.org.br/noticia/inscricoes-abertas-para-o-xvii-encontro-crea-sp-jovem/",
-    "vence_em": "2026-12-12"
   },
   {
     "titulo": "Mútua cria comissão para implementar a NR-1, com foco nos riscos psicossociais",
